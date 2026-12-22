@@ -1,0 +1,6 @@
+{
+  "name": "Survei 100",
+  "description": "Game kuis papan LED klasik ala Family Fortunes dan Famili 100 dengan mode Solo, Duel 2 Tim, dan Host Acara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
