@@ -1,32 +1,31 @@
 # Family Fortunes
 
-Game kuis papan LED biru klasik bergaya Family Fortunes / Famili 100 dalam bahasa Indonesia.
+A classic *Family Fortunes* / *Famili 100*-style blue LED board quiz game in Indonesian.
 
-## Aset Font & Papan (Board)
+## Font & Board Assets
 
-- **Font LED Dot-Matrix (5×7)**
-  - File font installable (`.ttf`): `public/assets/font/Survei100LED.ttf` (siap pakai di Windows/Mac/Figma/Photoshop)
-  - Generator `.ttf`: `scripts/generate-led-ttf.ts`
-  - Kode TypeScript: `src/lib/ledFont.ts`
-  - Export JSON: `public/assets/font/led-font-5x7.json` (berisi seluruh glyph `A–Z`, `0–9`, tanda baca, garis kosong, dan pola **X** besar)
-  - Font UI studio (via Google Fonts di `index.html`): `Chakra Petch`, `Plus Jakarta Sans`, `JetBrains Mono`
-- **Papan LED Klasik (Board)**
-  - Papan utama: `src/components/LedBoard.tsx` (1–8 jawaban acak, skor 3 digit, 3× **X** kiri / 1× **X** kanan atau sebaliknya)
-  - Papan Fast Money: `src/components/FastMoneyBoard.tsx` (2 kolom, timer 20d/25d, target 200 poin)
-  - Gambar papan kosong (blank): `public/assets/board/classic-blue-board-blank.png` & `public/assets/board/classic-blue-board-blank.svg`
-  - Generator papan kosong: `scripts/generate-blank-board.ts`
-  - Gambar papan referensi: `public/assets/board/classic-blue-board.jpg`
+- **LED Dot-Matrix Font (5×7)**
+  - Installable font file (`.ttf`): `public/assets/font/Survei100LED.ttf` (ready for use in Windows/Mac/Figma/Photoshop)
+  - `.ttf` generator: `scripts/generate-led-ttf.ts`
+  - TypeScript code: `src/lib/ledFont.ts`
+  - JSON export: `public/assets/font/led-font-5x7.json` (contains all glyphs: `A–Z`, `0–9`, punctuation, blank lines, and a large **X** pattern)
+  - Studio UI fonts (via Google Fonts in `index.html`): `Chakra Petch`, `Plus Jakarta Sans`, `JetBrains Mono`
+- **Classic LED Board**
+  - Main board: `src/components/LedBoard.tsx` (1–8 randomized answers, 3-digit score display, 3× **X** on the left / 1× **X** on the right, or vice versa)
+  - "Fast Money" board: `src/components/FastMoneyBoard.tsx` (2 columns, 20s/25s timer, 200-point target)
+  - Blank board images: `public/assets/board/classic-blue-board-blank.png` & `public/assets/board/classic-blue-board-blank.svg`
+  - Blank board generator: `scripts/generate-blank-board.ts`
+  - Reference board image: `public/assets/board/classic-blue-board.jpg`
 
-## Fitur Utama
+## Key Features
 
-- **Mode Permainan**: Solo, 2 Tim (dengan fase Rebut Poin), dan Host Acara (pintasan `1–8`, `Q`/`E`, `R`, `A`, `B`).
-- **Pengali Poin per Ronde**: Ronde 1–2 Single (1×), Ronde 3 Double (2×), Ronde 4–5 Triple (3×), Ronde 6 dst. Acak.
-- **Jumlah Jawaban Acak**: Setiap ronde menampilkan 1–8 jawaban secara acak.
-- **Aturan X**: Kiri 3× X / Kanan 1× X (atau sebaliknya).
-- **Babak Fast Money**: Terbuka otomatis saat mencapai 300 poin atau lebih di Main Round.
-- **Edit Soal & Jawaban**: Tambah, edit, dan hapus soal (1–8 jawaban, poin, sinonim) tanpa kategori langsung di menu Bank Soal.
+- **Game Modes**: Solo, 2-Team (including a "steal" phase), and Host Mode (with keyboard shortcuts: `1–8`, `Q`/`E`, `R`, `A`, `B`). - **Point Multiplier per Round**: Rounds 1–2: Single (1×); Round 3: Double (2×); Rounds 4–5: Triple (3×); Round 6 onwards: Randomized.
+- **Randomized Number of Answers**: Each round displays between 1 and 8 answers, selected at random.
+- **"X" (Strike) Rules**: 3 strikes for the left side / 1 strike for the right side (or vice versa).
+- **Fast Money Round**: Automatically unlocked upon reaching a score of 300 points or more during the Main Round.
+- **Edit Questions & Answers**: Add, edit, or delete questions (including 1–8 answers, point values, and synonyms)—without the need for categories—directly via the Question Bank menu.
 
-## Menjalankan Secara Lokal
+## Running Locally
 
 ```bash
 npm install
