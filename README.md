@@ -1,4 +1,4 @@
-# Survei 100
+# Family Fortunes
 
 Game kuis papan LED biru klasik bergaya Family Fortunes / Famili 100 dalam bahasa Indonesia.
 
