@@ -5,6 +5,8 @@ Game kuis papan LED biru klasik bergaya Family Fortunes / Famili 100 dalam bahas
 ## Aset Font & Papan (Board)
 
 - **Font LED Dot-Matrix (5×7)**
+  - File font installable (`.ttf`): `public/assets/font/Survei100LED.ttf` (siap pakai di Windows/Mac/Figma/Photoshop)
+  - Generator `.ttf`: `scripts/generate-led-ttf.ts`
   - Kode TypeScript: `src/lib/ledFont.ts`
   - Export JSON: `public/assets/font/led-font-5x7.json` (berisi seluruh glyph `A–Z`, `0–9`, tanda baca, garis kosong, dan pola **X** besar)
   - Font UI studio (via Google Fonts di `index.html`): `Chakra Petch`, `Plus Jakarta Sans`, `JetBrains Mono`
