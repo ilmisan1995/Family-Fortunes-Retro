@@ -13,6 +13,8 @@ Game kuis papan LED biru klasik bergaya Family Fortunes / Famili 100 dalam bahas
 - **Papan LED Klasik (Board)**
   - Papan utama: `src/components/LedBoard.tsx` (1–8 jawaban acak, skor 3 digit, 3× **X** kiri / 1× **X** kanan atau sebaliknya)
   - Papan Fast Money: `src/components/FastMoneyBoard.tsx` (2 kolom, timer 20d/25d, target 200 poin)
+  - Gambar papan kosong (blank): `public/assets/board/classic-blue-board-blank.png` & `public/assets/board/classic-blue-board-blank.svg`
+  - Generator papan kosong: `scripts/generate-blank-board.ts`
   - Gambar papan referensi: `public/assets/board/classic-blue-board.jpg`
 
 ## Fitur Utama
